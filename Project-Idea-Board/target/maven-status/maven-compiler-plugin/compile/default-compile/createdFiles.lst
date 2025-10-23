@@ -1,0 +1,17 @@
+com\projectboard\ProjectIdeaBoardApplication.class
+com\projectboard\repository\TagRepository.class
+com\projectboard\service\AuthService.class
+com\projectboard\controller\ProjectController.class
+com\projectboard\repository\ProjectIdeaRepository.class
+com\projectboard\repository\UserRepository.class
+com\projectboard\security\JwtUtil.class
+com\projectboard\service\ProjectService.class
+com\projectboard\model\Tag.class
+com\projectboard\model\Comment.class
+com\projectboard\model\ProjectIdea.class
+com\projectboard\dto\AuthResponse.class
+com\projectboard\security\SecurityConfig.class
+com\projectboard\controller\AuthController.class
+com\projectboard\model\User.class
+com\projectboard\repository\CommentRepository.class
+com\projectboard\dto\AuthRequest.class
